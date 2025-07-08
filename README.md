@@ -19,8 +19,8 @@
 
 ## Projects
 Here are some projects I'm working on or plan to start:
--A website to showcase my projects and skills.
-- A web app that generates random passwords based on user-defined criteria (length, special characters, etc.).
+🚑 Built a First Aid & Home Care Advisor Chatbot using GenAI for the Crayon’d GenAI Internship Project.
+🔗 Powered by LangChain, Gemini Pro, Pinecone, and real-time health APIs with a clean FastAPI backend and Next.js frontend.
 
 ## Connect with Me
 - 🌐 [LinkedIn]:https://www.linkedin.com/in/abdus-sami-8a5ab427a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
