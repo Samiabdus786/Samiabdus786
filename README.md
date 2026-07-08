@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abdus Sami</h1>
 
 <h3 align="center">
-Final-Year B.Tech Student • Artificial Intelligence & Machine Learning • GenAI Developer • Competitive Programmer
+Final-Year B.Tech Student • Artificial Intelligence & Machine Learning • Competitive Programmer
 </h3>
 
 <p align="center">
